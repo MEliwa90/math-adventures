@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "generated": "2026-12-26",
+  "app": "Math Adventures / مغامرات الحساب",
+  "voice": {
+    "language": "ar",
+    "dialect": "ar-EG",
+    "dir": "ar",
+    "container": "m4a",
+    "codec": "aac",
+    "bitrate": "56k",
+    "sample_rate": 48000,
+    "channels": 1,
+    "loudness_lufs": -16,
+    "true_peak_max_db": -1.0,
+    "trim": "0.02s fade in, 0.06s fade out, no leading silence kept"
+  },
+  "source": "Owner's own recordings katkoot_01..14, cut and re-processed.",
+  "candidates": [
+    {
+      "file": "candidates/map_stars_flag.m4a",
+      "text": "لازم يجمع كل النجوم الأول، وبعدها يوصل للعلم.",
+      "source_clip": "katkoot_09.wav 2.90-6.95",
+      "maps_to": "B01",
+      "status": "candidate",
+      "note": "Wording mismatch: says العلم (flag), the map shows a castle. Use only if the art or the wording changes."
+    }
+  ],
+  "lines": [
+    {
+      "code": "A01",
+      "screen": "welcome",
+      "screen_ar": "الترحيب واختيار السن",
+      "text": "أهلاً بيك يا بطل!",
+      "tone": "فرحان",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "A02",
+      "screen": "welcome",
+      "screen_ar": "الترحيب واختيار السن",
+      "text": "هنتعلّم الحساب وإحنا بنلعب، درس ورا درس.",
+      "tone": "دافي ومطمّن",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "A03",
+      "screen": "welcome",
+      "screen_ar": "الترحيب واختيار السن",
+      "text": "عندك كام سنة؟ دوس على رقمك.",
+      "tone": "سؤال بسيط وودود",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "A04",
+      "screen": "welcome",
+      "screen_ar": "الترحيب واختيار السن",
+      "text": "يلا نبدأ!",
+      "tone": "حماس",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "B01",
+      "screen": "map",
+      "screen_ar": "الخريطة",
+      "text": "دي خريطة الدروس. كل ما تخلّص درس، تفتح اللي بعده.",
+      "tone": "شرح هادي",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "B02",
+      "screen": "map",
+      "screen_ar": "الخريطة",
+      "text": "الدرس الجاي بتاعك جاهز.",
+      "tone": "تشجيع",
+      "priority": "later",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "B03",
+      "screen": "map",
+      "screen_ar": "الخريطة",
+      "text": "الدرس ده لسه مقفول. خلّص اللي قبله الأول.",
+      "tone": "لطيف",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "C00",
+      "screen": "lesson",
+      "screen_ar": "شرح الدرس",
+      "text": "الجمع والطرح بالصور، يعد بعينه ويختار الإجابة الصح.",
+      "tone": "مقدمة درس الجمع",
+      "priority": "essential",
+      "status": "ready",
+      "file": "ar/lesson_add_intro.m4a",
+      "source_clip": "katkoot_06.wav 0.30-4.42"
+    },
+    {
+      "code": "C01",
+      "screen": "lesson",
+      "screen_ar": "شرح الدرس",
+      "text": "تعالى نشوف الفكرة بالصور.",
+      "tone": "هادي ومشجّع",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "C02",
+      "screen": "lesson",
+      "screen_ar": "شرح الدرس",
+      "text": "دوس على السهم عشان نكمّل.",
+      "tone": "توجيه بسيط",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "C03",
+      "screen": "lesson",
+      "screen_ar": "شرح الدرس",
+      "text": "فهمت؟ يلا نجرّب مع بعض.",
+      "tone": "حماس هادي",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "C04",
+      "screen": "lesson",
+      "screen_ar": "شرح الدرس",
+      "text": "نتفرج تاني؟ مفيش مشكلة.",
+      "tone": "مطمّن",
+      "priority": "later",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "D01",
+      "screen": "practice",
+      "screen_ar": "سؤال التدريب",
+      "text": "عايزين نكوّن عشرة، معانا ستة، نضيف كام؟",
+      "tone": "قراءة واضحة وبطيئة",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "D02",
+      "screen": "practice",
+      "screen_ar": "سؤال التدريب",
+      "text": "برافو يا بطل!",
+      "tone": "فرح",
+      "priority": "essential",
+      "status": "ready",
+      "file": "ar/answer_correct.m4a",
+      "source_clip": "katkoot_09.wav 7.33-8.28"
+    },
+    {
+      "code": "D03",
+      "screen": "practice",
+      "screen_ar": "سؤال التدريب",
+      "text": "محاولة حلوة، جرّب تاني.",
+      "tone": "لطيف، من غير لوم",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "D04",
+      "screen": "practice",
+      "screen_ar": "سؤال التدريب",
+      "text": "تعالى نشوفها مع بعض.",
+      "tone": "مطمّن",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "D05",
+      "screen": "practice",
+      "screen_ar": "سؤال التدريب",
+      "text": "بص على المربعات الفاضية وعدّها.",
+      "tone": "مساعدة",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "D06",
+      "screen": "practice",
+      "screen_ar": "سؤال التدريب",
+      "text": "الإجابة أربعة.",
+      "tone": "واضح",
+      "priority": "later",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "E01",
+      "screen": "result",
+      "screen_ar": "النتيجة والنجوم",
+      "text": "خلّصت الدرس!",
+      "tone": "فرح",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "E02",
+      "screen": "result",
+      "screen_ar": "النتيجة والنجوم",
+      "text": "كسبت تلات نجوم!",
+      "tone": "فرح",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "E03",
+      "screen": "result",
+      "screen_ar": "النتيجة والنجوم",
+      "text": "الدرس اللي بعده مستنيك.",
+      "tone": "تشجيع",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "E04",
+      "screen": "result",
+      "screen_ar": "النتيجة والنجوم",
+      "text": "يلا نكمّل!",
+      "tone": "حماس",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "F01",
+      "screen": "parent",
+      "screen_ar": "شاشة الأب والأم",
+      "text": "الشاشة دي للأب والأم. اكتب الرقم السري.",
+      "tone": "واضح وهادي",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "F02",
+      "screen": "parent",
+      "screen_ar": "شاشة الأب والأم",
+      "text": "تقرير أسبوعي، وتحديد لوقت اللعب.",
+      "tone": "محايد ومهني",
+      "priority": "essential",
+      "status": "ready",
+      "file": "ar/parent_report.m4a",
+      "source_clip": "katkoot_13.wav 2.31-5.00"
+    },
+    {
+      "code": "F03",
+      "screen": "parent",
+      "screen_ar": "شاشة الأب والأم",
+      "text": "وقت التعلّم النهاردة خلص. نكمل بكرة.",
+      "tone": "لطيف",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "F04",
+      "screen": "parent",
+      "screen_ar": "شاشة الأب والأم",
+      "text": "ابنك بيتحسن في الجمع.",
+      "tone": "محايد",
+      "priority": "later",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "G01",
+      "screen": "rewards",
+      "screen_ar": "المكافآت",
+      "text": "دي هداياك. اجمع نجوم واشتري اللي يعجبك.",
+      "tone": "مرح",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "G02",
+      "screen": "rewards",
+      "screen_ar": "المكافآت",
+      "text": "لسه محتاج نجوم أكتر. كمّل دروس وارجع.",
+      "tone": "لطيف",
+      "priority": "essential",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "G03",
+      "screen": "rewards",
+      "screen_ar": "المكافآت",
+      "text": "لبّس كتكوت الجديد!",
+      "tone": "مرح",
+      "priority": "later",
+      "status": "missing",
+      "file": null,
+      "source_clip": null
+    },
+    {
+      "code": "H01",
+      "screen": "general",
+      "screen_ar": "عام",
+      "text": "يلا نلعب!",
+      "tone": "حماس، أول ما التطبيق يفتح",
+      "priority": "essential",
+      "status": "ready",
+      "file": "ar/app_start.m4a",
+      "source_clip": "katkoot_14.wav 3.55-4.40"
+    }
+  ]
+}

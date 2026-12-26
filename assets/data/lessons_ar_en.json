@@ -1,0 +1,1735 @@
+{
+  "app": "Math Adventures",
+  "version": 1,
+  "lesson_count": 48,
+  "lessons": [
+    {
+      "id": "a3-numbers-1-5",
+      "age": 3,
+      "order": 1,
+      "topic": "number recognition",
+      "title": {
+        "ar": "التعرف على الأرقام من 1 إلى 5",
+        "en": "Meet numbers 1 to 5"
+      },
+      "explanation": {
+        "ar": "الأرقام شكلها مختلف، وكل رقم ليه اسم. يلا نشاور على الرقم ونقوله سوا!",
+        "en": "Numbers have different shapes and names. Point to each number and say it with me!"
+      },
+      "video": {
+        "ar": "videos/a3-numbers-1-5_ar.mp4",
+        "en": "videos/a3-numbers-1-5_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a3-count-objects-1-5",
+      "age": 3,
+      "order": 2,
+      "topic": "counting",
+      "title": {
+        "ar": "نعدّ الأشياء لحد 5",
+        "en": "Count objects to 5"
+      },
+      "explanation": {
+        "ar": "كل تفاحة بنعدّها مرة واحدة. واحد، اتنين، تلاتة!",
+        "en": "Count each apple once. One, two, three!"
+      },
+      "video": {
+        "ar": "videos/a3-count-objects-1-5_ar.mp4",
+        "en": "videos/a3-count-objects-1-5_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a3-match-number-quantity",
+      "age": 3,
+      "order": 3,
+      "topic": "matching",
+      "title": {
+        "ar": "وصل الرقم بالكمية",
+        "en": "Match number to quantity"
+      },
+      "explanation": {
+        "ar": "اختار المجموعة اللي فيها نفس عدد النقط اللي على البطاقة.",
+        "en": "Choose the group with the same number of dots as the card."
+      },
+      "video": {
+        "ar": "videos/a3-match-number-quantity_ar.mp4",
+        "en": "videos/a3-match-number-quantity_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a3-more-or-less",
+      "age": 3,
+      "order": 4,
+      "topic": "comparison",
+      "title": {
+        "ar": "مين أكتر؟",
+        "en": "Which has more?"
+      },
+      "explanation": {
+        "ar": "بص على المجموعتين. أنهي مجموعة فيها حاجات أكتر؟",
+        "en": "Look at the two groups. Which one has more?"
+      },
+      "video": {
+        "ar": "videos/a3-more-or-less_ar.mp4",
+        "en": "videos/a3-more-or-less_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a3-shapes-and-patterns",
+      "age": 3,
+      "order": 5,
+      "topic": "patterns",
+      "title": {
+        "ar": "الأشكال والأنماط",
+        "en": "Shapes and patterns"
+      },
+      "explanation": {
+        "ar": "لاحظ النمط: دائرة، مربع، دائرة... إيه الشكل اللي بعد كده؟",
+        "en": "Notice the pattern: circle, square, circle... what comes next?"
+      },
+      "video": {
+        "ar": "videos/a3-shapes-and-patterns_ar.mp4",
+        "en": "videos/a3-shapes-and-patterns_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a3-add-one",
+      "age": 3,
+      "order": 6,
+      "topic": "early addition",
+      "title": {
+        "ar": "نزود واحد",
+        "en": "Add one"
+      },
+      "explanation": {
+        "ar": "معانا 2 كورة. لو زودنا كورة واحدة، يبقى عندنا كام؟",
+        "en": "We have 2 balls. Add one more. How many do we have?"
+      },
+      "video": {
+        "ar": "videos/a3-add-one_ar.mp4",
+        "en": "videos/a3-add-one_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a4-numbers-1-10",
+      "age": 4,
+      "order": 1,
+      "topic": "number sequence",
+      "title": {
+        "ar": "الأرقام من 1 إلى 10",
+        "en": "Numbers 1 to 10"
+      },
+      "explanation": {
+        "ar": "هنرتب الأرقام من واحد لعشرة، ونعدّ مع مايلو.",
+        "en": "Let's put the numbers from one to ten in order and count with Milo."
+      },
+      "video": {
+        "ar": "videos/a4-numbers-1-10_ar.mp4",
+        "en": "videos/a4-numbers-1-10_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a4-count-objects-1-10",
+      "age": 4,
+      "order": 2,
+      "topic": "counting",
+      "title": {
+        "ar": "العد لحد 10",
+        "en": "Count to 10"
+      },
+      "explanation": {
+        "ar": "المس كل نجمة مرة واحدة وإنت بتعدّ بصوتك.",
+        "en": "Touch each star once while counting aloud."
+      },
+      "video": {
+        "ar": "videos/a4-count-objects-1-10_ar.mp4",
+        "en": "videos/a4-count-objects-1-10_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a4-compare-sets",
+      "age": 4,
+      "order": 3,
+      "topic": "comparison",
+      "title": {
+        "ar": "مقارنة المجموعات",
+        "en": "Compare groups"
+      },
+      "explanation": {
+        "ar": "استخدم العد عشان تعرف أنهي مجموعة أكبر وأنهي أصغر.",
+        "en": "Count to find which group is bigger and which is smaller."
+      },
+      "video": {
+        "ar": "videos/a4-compare-sets_ar.mp4",
+        "en": "videos/a4-compare-sets_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a4-add-with-pictures",
+      "age": 4,
+      "order": 4,
+      "topic": "addition",
+      "title": {
+        "ar": "جمع بالصور",
+        "en": "Addition with pictures"
+      },
+      "explanation": {
+        "ar": "عندنا 3 بالونات، وجالنا 2 كمان. نجمعهم سوا.",
+        "en": "We have 3 balloons and get 2 more. Let's put them together."
+      },
+      "video": {
+        "ar": "videos/a4-add-with-pictures_ar.mp4",
+        "en": "videos/a4-add-with-pictures_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a4-take-away-to-5",
+      "age": 4,
+      "order": 5,
+      "topic": "subtraction",
+      "title": {
+        "ar": "الطرح بالصور لحد 5",
+        "en": "Take away within 5"
+      },
+      "explanation": {
+        "ar": "كان عندنا 5 سمكات، واحدة راحت تستخبى. فاضل كام؟",
+        "en": "There were 5 fish. One swam away to hide. How many are left?"
+      },
+      "video": {
+        "ar": "videos/a4-take-away-to-5_ar.mp4",
+        "en": "videos/a4-take-away-to-5_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "معانا 8 تفاحات وأكلنا 3. فاضل كام؟",
+          "prompt_en": "We have 8 apples and eat 3. How many are left?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "8 ناقص 3 يساوي 5.",
+          "explanation_en": "8 minus 3 equals 5."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a4-number-line-intro",
+      "age": 4,
+      "order": 6,
+      "topic": "number line",
+      "title": {
+        "ar": "خط الأعداد",
+        "en": "Meet the number line"
+      },
+      "explanation": {
+        "ar": "ابدأ من الرقم، وخد خطوة لقدّام عشان تزود واحد.",
+        "en": "Start at a number and take one step forward to add one."
+      },
+      "video": {
+        "ar": "videos/a4-number-line-intro_ar.mp4",
+        "en": "videos/a4-number-line-intro_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a5-numbers-to-20",
+      "age": 5,
+      "order": 1,
+      "topic": "number sequence",
+      "title": {
+        "ar": "الأرقام لحد 20",
+        "en": "Numbers to 20"
+      },
+      "explanation": {
+        "ar": "هنعدّ بعد عشرة: 11، 12، 13... لحد 20.",
+        "en": "Let's count past ten: 11, 12, 13... all the way to 20."
+      },
+      "video": {
+        "ar": "videos/a5-numbers-to-20_ar.mp4",
+        "en": "videos/a5-numbers-to-20_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a5-tens-and-ones-intro",
+      "age": 5,
+      "order": 2,
+      "topic": "place value",
+      "title": {
+        "ar": "العشرات والآحاد",
+        "en": "Tens and ones"
+      },
+      "explanation": {
+        "ar": "العدد 14 فيه عشرة واحدة و4 آحاد.",
+        "en": "The number 14 has one ten and four ones."
+      },
+      "video": {
+        "ar": "videos/a5-tens-and-ones-intro_ar.mp4",
+        "en": "videos/a5-tens-and-ones-intro_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a5-add-within-10",
+      "age": 5,
+      "order": 3,
+      "topic": "addition",
+      "title": {
+        "ar": "الجمع لحد 10",
+        "en": "Addition within 10"
+      },
+      "explanation": {
+        "ar": "نجمع مجموعتين ونستخدم صوابعنا أو الصور للمساعدة.",
+        "en": "Combine two groups and use fingers or pictures to help."
+      },
+      "video": {
+        "ar": "videos/a5-add-within-10_ar.mp4",
+        "en": "videos/a5-add-within-10_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a5-subtract-within-10",
+      "age": 5,
+      "order": 4,
+      "topic": "subtraction",
+      "title": {
+        "ar": "الطرح لحد 10",
+        "en": "Subtraction within 10"
+      },
+      "explanation": {
+        "ar": "ابدأ بالعدد الكبير وشيل منه العدد التاني.",
+        "en": "Start with the larger number and take away the other number."
+      },
+      "video": {
+        "ar": "videos/a5-subtract-within-10_ar.mp4",
+        "en": "videos/a5-subtract-within-10_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a5-number-bonds-10",
+      "age": 5,
+      "order": 5,
+      "topic": "number bonds",
+      "title": {
+        "ar": "تكوين العدد 10",
+        "en": "Make ten"
+      },
+      "explanation": {
+        "ar": "إيه العدد اللي نضيفه لـ6 عشان نوصل لـ10؟",
+        "en": "What number do we add to 6 to make 10?"
+      },
+      "video": {
+        "ar": "videos/a5-number-bonds-10_ar.mp4",
+        "en": "videos/a5-number-bonds-10_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a5-simple-word-problems",
+      "age": 5,
+      "order": 6,
+      "topic": "word problems",
+      "title": {
+        "ar": "مسائل من الحياة",
+        "en": "Everyday math stories"
+      },
+      "explanation": {
+        "ar": "مع مايلو 4 مكعبات، ولقى 3. كام مكعب بقى معاه؟",
+        "en": "Milo has 4 blocks and finds 3 more. How many blocks now?"
+      },
+      "video": {
+        "ar": "videos/a5-simple-word-problems_ar.mp4",
+        "en": "videos/a5-simple-word-problems_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a6-count-to-100",
+      "age": 6,
+      "order": 1,
+      "topic": "counting",
+      "title": {
+        "ar": "العد لحد 100",
+        "en": "Count to 100"
+      },
+      "explanation": {
+        "ar": "هنعد بالعشرات وبعدين نكمل بالآحاد لحد 100.",
+        "en": "Count by tens, then ones, all the way to 100."
+      },
+      "video": {
+        "ar": "videos/a6-count-to-100_ar.mp4",
+        "en": "videos/a6-count-to-100_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a6-place-value-to-100",
+      "age": 6,
+      "order": 2,
+      "topic": "place value",
+      "title": {
+        "ar": "القيمة المكانية لحد 100",
+        "en": "Place value to 100"
+      },
+      "explanation": {
+        "ar": "في العدد 36، الرقم 3 معناه 3 عشرات والـ6 معناها 6 آحاد.",
+        "en": "In 36, the 3 means three tens and the 6 means six ones."
+      },
+      "video": {
+        "ar": "videos/a6-place-value-to-100_ar.mp4",
+        "en": "videos/a6-place-value-to-100_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a6-addition-within-20",
+      "age": 6,
+      "order": 3,
+      "topic": "addition",
+      "title": {
+        "ar": "الجمع لحد 20",
+        "en": "Addition within 20"
+      },
+      "explanation": {
+        "ar": "استخدم تكوين العشرة عشان تحل 8 + 5 بسهولة.",
+        "en": "Make a ten to solve 8 + 5 more easily."
+      },
+      "video": {
+        "ar": "videos/a6-addition-within-20_ar.mp4",
+        "en": "videos/a6-addition-within-20_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a6-subtraction-within-20",
+      "age": 6,
+      "order": 4,
+      "topic": "subtraction",
+      "title": {
+        "ar": "الطرح لحد 20",
+        "en": "Subtraction within 20"
+      },
+      "explanation": {
+        "ar": "فكر: كام خطوة نرجع من 15 عشان نوصل لـ9؟",
+        "en": "Think: how many steps back from 15 to reach 9?"
+      },
+      "video": {
+        "ar": "videos/a6-subtraction-within-20_ar.mp4",
+        "en": "videos/a6-subtraction-within-20_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "معانا 8 تفاحات وأكلنا 3. فاضل كام؟",
+          "prompt_en": "We have 8 apples and eat 3. How many are left?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "8 ناقص 3 يساوي 5.",
+          "explanation_en": "8 minus 3 equals 5."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a6-skip-counting",
+      "age": 6,
+      "order": 5,
+      "topic": "patterns",
+      "title": {
+        "ar": "العد بالقفز",
+        "en": "Skip counting"
+      },
+      "explanation": {
+        "ar": "نعد 2، 4، 6، 8... كل مرة نزود 2.",
+        "en": "Count 2, 4, 6, 8... adding 2 each time."
+      },
+      "video": {
+        "ar": "videos/a6-skip-counting_ar.mp4",
+        "en": "videos/a6-skip-counting_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a6-intro-multiplication",
+      "age": 6,
+      "order": 6,
+      "topic": "multiplication intro",
+      "title": {
+        "ar": "يعني إيه ضرب؟",
+        "en": "What is multiplication?"
+      },
+      "explanation": {
+        "ar": "الضرب مجموعات متساوية. 3 مجموعات، في كل مجموعة 2 نجمة.",
+        "en": "Multiplication means equal groups: 3 groups with 2 stars each."
+      },
+      "video": {
+        "ar": "videos/a6-intro-multiplication_ar.mp4",
+        "en": "videos/a6-intro-multiplication_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "كام ناتج 3 × 4؟",
+          "prompt_en": "What is 3 × 4?",
+          "choices": [
+            7,
+            12,
+            14
+          ],
+          "answer": 12,
+          "explanation_ar": "3 مجموعات في كل مجموعة 4 تساوي 12.",
+          "explanation_en": "3 groups of 4 make 12."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a7-addition-to-100",
+      "age": 7,
+      "order": 1,
+      "topic": "addition",
+      "title": {
+        "ar": "الجمع لحد 100",
+        "en": "Addition to 100"
+      },
+      "explanation": {
+        "ar": "رتب العشرات والآحاد، واجمع كل خانة لوحدها.",
+        "en": "Line up tens and ones, then add each place."
+      },
+      "video": {
+        "ar": "videos/a7-addition-to-100_ar.mp4",
+        "en": "videos/a7-addition-to-100_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a7-subtraction-to-100",
+      "age": 7,
+      "order": 2,
+      "topic": "subtraction",
+      "title": {
+        "ar": "الطرح لحد 100",
+        "en": "Subtraction to 100"
+      },
+      "explanation": {
+        "ar": "اطرح الآحاد الأول، ولو احتجت استلف عشرة بالطريقة المصورة.",
+        "en": "Subtract ones first; use the visual regrouping method if needed."
+      },
+      "video": {
+        "ar": "videos/a7-subtraction-to-100_ar.mp4",
+        "en": "videos/a7-subtraction-to-100_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "معانا 8 تفاحات وأكلنا 3. فاضل كام؟",
+          "prompt_en": "We have 8 apples and eat 3. How many are left?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "8 ناقص 3 يساوي 5.",
+          "explanation_en": "8 minus 3 equals 5."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a7-regrouping-addition",
+      "age": 7,
+      "order": 3,
+      "topic": "place value",
+      "title": {
+        "ar": "إعادة التجميع في الجمع",
+        "en": "Regrouping in addition"
+      },
+      "explanation": {
+        "ar": "لما الآحاد تبقى عشرة أو أكتر، نحول عشرة واحدة لخانة العشرات.",
+        "en": "When ones make ten or more, regroup ten ones as one ten."
+      },
+      "video": {
+        "ar": "videos/a7-regrouping-addition_ar.mp4",
+        "en": "videos/a7-regrouping-addition_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a7-multiplication-as-groups",
+      "age": 7,
+      "order": 4,
+      "topic": "multiplication",
+      "title": {
+        "ar": "الضرب كمجموعات",
+        "en": "Multiplication as equal groups"
+      },
+      "explanation": {
+        "ar": "4 مجموعات في كل واحدة 3 مكعبات: 4 × 3.",
+        "en": "Four groups with three blocks each: 4 × 3."
+      },
+      "video": {
+        "ar": "videos/a7-multiplication-as-groups_ar.mp4",
+        "en": "videos/a7-multiplication-as-groups_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "كام ناتج 3 × 4؟",
+          "prompt_en": "What is 3 × 4?",
+          "choices": [
+            7,
+            12,
+            14
+          ],
+          "answer": 12,
+          "explanation_ar": "3 مجموعات في كل مجموعة 4 تساوي 12.",
+          "explanation_en": "3 groups of 4 make 12."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a7-tables-2-5",
+      "age": 7,
+      "order": 5,
+      "topic": "times tables",
+      "title": {
+        "ar": "جداول الضرب 2 إلى 5",
+        "en": "Times tables 2 to 5"
+      },
+      "explanation": {
+        "ar": "اتعلم جداول 2 و3 و4 و5 باستخدام القفزات والمجموعات.",
+        "en": "Learn the 2, 3, 4 and 5 times tables using jumps and groups."
+      },
+      "video": {
+        "ar": "videos/a7-tables-2-5_ar.mp4",
+        "en": "videos/a7-tables-2-5_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "كام ناتج 3 × 4؟",
+          "prompt_en": "What is 3 × 4?",
+          "choices": [
+            7,
+            12,
+            14
+          ],
+          "answer": 12,
+          "explanation_ar": "3 مجموعات في كل مجموعة 4 تساوي 12.",
+          "explanation_en": "3 groups of 4 make 12."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a7-word-problems-2-steps",
+      "age": 7,
+      "order": 6,
+      "topic": "word problems",
+      "title": {
+        "ar": "مسائل من خطوتين",
+        "en": "Two-step word problems"
+      },
+      "explanation": {
+        "ar": "اقرأ المسألة وحدد العملية الأولى، وبعدها العملية التانية.",
+        "en": "Read the story, choose the first operation, then the second."
+      },
+      "video": {
+        "ar": "videos/a7-word-problems-2-steps_ar.mp4",
+        "en": "videos/a7-word-problems-2-steps_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a8-addition-subtraction-3digits",
+      "age": 8,
+      "order": 1,
+      "topic": "operations",
+      "title": {
+        "ar": "جمع وطرح أعداد من 3 خانات",
+        "en": "Three-digit addition and subtraction"
+      },
+      "explanation": {
+        "ar": "استخدم جدول المئات والعشرات والآحاد ونظم الحل تحت بعض.",
+        "en": "Use hundreds, tens and ones columns and line up the numbers."
+      },
+      "video": {
+        "ar": "videos/a8-addition-subtraction-3digits_ar.mp4",
+        "en": "videos/a8-addition-subtraction-3digits_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "معانا 8 تفاحات وأكلنا 3. فاضل كام؟",
+          "prompt_en": "We have 8 apples and eat 3. How many are left?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "8 ناقص 3 يساوي 5.",
+          "explanation_en": "8 minus 3 equals 5."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a8-multiplication-tables-6-10",
+      "age": 8,
+      "order": 2,
+      "topic": "times tables",
+      "title": {
+        "ar": "جداول الضرب 6 إلى 10",
+        "en": "Times tables 6 to 10"
+      },
+      "explanation": {
+        "ar": "هنستخدم الأنماط والعد بالقفز عشان نفتكر الجداول.",
+        "en": "Use patterns and skip counting to remember the tables."
+      },
+      "video": {
+        "ar": "videos/a8-multiplication-tables-6-10_ar.mp4",
+        "en": "videos/a8-multiplication-tables-6-10_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "كام ناتج 3 × 4؟",
+          "prompt_en": "What is 3 × 4?",
+          "choices": [
+            7,
+            12,
+            14
+          ],
+          "answer": 12,
+          "explanation_ar": "3 مجموعات في كل مجموعة 4 تساوي 12.",
+          "explanation_en": "3 groups of 4 make 12."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a8-division-intro",
+      "age": 8,
+      "order": 3,
+      "topic": "division",
+      "title": {
+        "ar": "مقدمة في القسمة",
+        "en": "Introduction to division"
+      },
+      "explanation": {
+        "ar": "القسمة توزيع بالتساوي. وزع 12 قطعة على 3 أصدقاء.",
+        "en": "Division means sharing equally. Share 12 pieces among 3 friends."
+      },
+      "video": {
+        "ar": "videos/a8-division-intro_ar.mp4",
+        "en": "videos/a8-division-intro_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "12 قطعة اتوزعوا بالتساوي على 3 أطفال. كل طفل ياخد كام؟",
+          "prompt_en": "12 pieces are shared equally among 3 children. How many each?",
+          "choices": [
+            3,
+            4,
+            5
+          ],
+          "answer": 4,
+          "explanation_ar": "12 ÷ 3 = 4.",
+          "explanation_en": "12 divided by 3 equals 4."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a8-fractions-halves-quarters",
+      "age": 8,
+      "order": 4,
+      "topic": "fractions",
+      "title": {
+        "ar": "أنصاف وأرباع",
+        "en": "Halves and quarters"
+      },
+      "explanation": {
+        "ar": "لما نقسم حاجة لجزئين متساويين، كل جزء اسمه نصف.",
+        "en": "When we split something into two equal parts, each part is a half."
+      },
+      "video": {
+        "ar": "videos/a8-fractions-halves-quarters_ar.mp4",
+        "en": "videos/a8-fractions-halves-quarters_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "لو قسمنا شكل لجزئين متساويين، كل جزء اسمه إيه؟",
+          "prompt_en": "If a shape is split into two equal parts, what is each part called?",
+          "choices": [
+            "نصف",
+            "ربع",
+            "ثلث"
+          ],
+          "answer": "نصف",
+          "explanation_ar": "كل جزء من جزئين متساويين اسمه نصف.",
+          "explanation_en": "Each of two equal parts is a half."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a8-multiplication-word-problems",
+      "age": 8,
+      "order": 5,
+      "topic": "word problems",
+      "title": {
+        "ar": "مسائل الضرب",
+        "en": "Multiplication stories"
+      },
+      "explanation": {
+        "ar": "في كل صندوق 6 كرات، وعندنا 4 صناديق. كام كرة؟",
+        "en": "Each box has 6 balls. There are 4 boxes. How many balls?"
+      },
+      "video": {
+        "ar": "videos/a8-multiplication-word-problems_ar.mp4",
+        "en": "videos/a8-multiplication-word-problems_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "كام ناتج 3 × 4؟",
+          "prompt_en": "What is 3 × 4?",
+          "choices": [
+            7,
+            12,
+            14
+          ],
+          "answer": 12,
+          "explanation_ar": "3 مجموعات في كل مجموعة 4 تساوي 12.",
+          "explanation_en": "3 groups of 4 make 12."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a8-mental-math-strategies",
+      "age": 8,
+      "order": 6,
+      "topic": "mental math",
+      "title": {
+        "ar": "حيل الحساب الذهني",
+        "en": "Mental math strategies"
+      },
+      "explanation": {
+        "ar": "قرب العدد لعشرة سهلة، احسب، وبعدها ظبط الفرق.",
+        "en": "Make a friendly ten, calculate, then adjust the difference."
+      },
+      "video": {
+        "ar": "videos/a8-mental-math-strategies_ar.mp4",
+        "en": "videos/a8-mental-math-strategies_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a9-multi-digit-operations",
+      "age": 9,
+      "order": 1,
+      "topic": "operations",
+      "title": {
+        "ar": "عمليات على أعداد كبيرة",
+        "en": "Multi-digit operations"
+      },
+      "explanation": {
+        "ar": "راجع القيمة المكانية ونظم خطوات الجمع والطرح بدقة.",
+        "en": "Review place value and organize addition and subtraction carefully."
+      },
+      "video": {
+        "ar": "videos/a9-multi-digit-operations_ar.mp4",
+        "en": "videos/a9-multi-digit-operations_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a9-all-times-tables",
+      "age": 9,
+      "order": 2,
+      "topic": "times tables",
+      "title": {
+        "ar": "مراجعة جداول الضرب 1-10",
+        "en": "Master times tables 1 to 10"
+      },
+      "explanation": {
+        "ar": "كل جدول له نمط. لاحظ النمط وجرب تستنتج الناتج قبل ما تشوفه.",
+        "en": "Every table has a pattern. Spot it and predict the answer."
+      },
+      "video": {
+        "ar": "videos/a9-all-times-tables_ar.mp4",
+        "en": "videos/a9-all-times-tables_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "كام ناتج 3 × 4؟",
+          "prompt_en": "What is 3 × 4?",
+          "choices": [
+            7,
+            12,
+            14
+          ],
+          "answer": 12,
+          "explanation_ar": "3 مجموعات في كل مجموعة 4 تساوي 12.",
+          "explanation_en": "3 groups of 4 make 12."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a9-division-with-remainders",
+      "age": 9,
+      "order": 3,
+      "topic": "division",
+      "title": {
+        "ar": "القسمة والباقي",
+        "en": "Division with remainders"
+      },
+      "explanation": {
+        "ar": "لو التوزيع مش متساوي بالكامل، اللي يتبقى اسمه الباقي.",
+        "en": "If equal sharing leaves some items, the leftovers are the remainder."
+      },
+      "video": {
+        "ar": "videos/a9-division-with-remainders_ar.mp4",
+        "en": "videos/a9-division-with-remainders_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "12 قطعة اتوزعوا بالتساوي على 3 أطفال. كل طفل ياخد كام؟",
+          "prompt_en": "12 pieces are shared equally among 3 children. How many each?",
+          "choices": [
+            3,
+            4,
+            5
+          ],
+          "answer": 4,
+          "explanation_ar": "12 ÷ 3 = 4.",
+          "explanation_en": "12 divided by 3 equals 4."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a9-fractions-equivalence",
+      "age": 9,
+      "order": 4,
+      "topic": "fractions",
+      "title": {
+        "ar": "كسور متكافئة",
+        "en": "Equivalent fractions"
+      },
+      "explanation": {
+        "ar": "نص البيتزا يساوي اتنين من أربعة أجزاء متساوية.",
+        "en": "Half a pizza equals two of four equal slices."
+      },
+      "video": {
+        "ar": "videos/a9-fractions-equivalence_ar.mp4",
+        "en": "videos/a9-fractions-equivalence_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "لو قسمنا شكل لجزئين متساويين، كل جزء اسمه إيه؟",
+          "prompt_en": "If a shape is split into two equal parts, what is each part called?",
+          "choices": [
+            "نصف",
+            "ربع",
+            "ثلث"
+          ],
+          "answer": "نصف",
+          "explanation_ar": "كل جزء من جزئين متساويين اسمه نصف.",
+          "explanation_en": "Each of two equal parts is a half."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a9-mixed-operations",
+      "age": 9,
+      "order": 5,
+      "topic": "operations",
+      "title": {
+        "ar": "ترتيب العمليات البسيط",
+        "en": "Order of operations"
+      },
+      "explanation": {
+        "ar": "حل الضرب والقسمة قبل الجمع والطرح في المسائل المختلطة.",
+        "en": "Do multiplication and division before addition and subtraction in mixed problems."
+      },
+      "video": {
+        "ar": "videos/a9-mixed-operations_ar.mp4",
+        "en": "videos/a9-mixed-operations_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a9-measurement-and-time",
+      "age": 9,
+      "order": 6,
+      "topic": "measurement",
+      "title": {
+        "ar": "القياس والوقت",
+        "en": "Measurement and time"
+      },
+      "explanation": {
+        "ar": "اتعلم تقيس الطول وتقرأ الساعة وتحسب الزمن بين حدثين.",
+        "en": "Measure length, read clocks and find elapsed time."
+      },
+      "video": {
+        "ar": "videos/a9-measurement-and-time_ar.mp4",
+        "en": "videos/a9-measurement-and-time_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a10-advanced-multiplication",
+      "age": 10,
+      "order": 1,
+      "topic": "multiplication",
+      "title": {
+        "ar": "الضرب المتقدم",
+        "en": "Advanced multiplication"
+      },
+      "explanation": {
+        "ar": "فك العدد لأجزاء أسهل، واضرب كل جزء وبعدين اجمع النتائج.",
+        "en": "Break a number into easier parts, multiply each part, then add."
+      },
+      "video": {
+        "ar": "videos/a10-advanced-multiplication_ar.mp4",
+        "en": "videos/a10-advanced-multiplication_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "كام ناتج 3 × 4؟",
+          "prompt_en": "What is 3 × 4?",
+          "choices": [
+            7,
+            12,
+            14
+          ],
+          "answer": 12,
+          "explanation_ar": "3 مجموعات في كل مجموعة 4 تساوي 12.",
+          "explanation_en": "3 groups of 4 make 12."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a10-long-division-foundations",
+      "age": 10,
+      "order": 2,
+      "topic": "division",
+      "title": {
+        "ar": "أساسيات القسمة المطولة",
+        "en": "Long division foundations"
+      },
+      "explanation": {
+        "ar": "قسم خطوة خطوة: اقسم، اضرب، اطرح، ونزل الرقم التالي.",
+        "en": "Divide step by step: divide, multiply, subtract, bring down."
+      },
+      "video": {
+        "ar": "videos/a10-long-division-foundations_ar.mp4",
+        "en": "videos/a10-long-division-foundations_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "12 قطعة اتوزعوا بالتساوي على 3 أطفال. كل طفل ياخد كام؟",
+          "prompt_en": "12 pieces are shared equally among 3 children. How many each?",
+          "choices": [
+            3,
+            4,
+            5
+          ],
+          "answer": 4,
+          "explanation_ar": "12 ÷ 3 = 4.",
+          "explanation_en": "12 divided by 3 equals 4."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a10-fractions-add-subtract",
+      "age": 10,
+      "order": 3,
+      "topic": "fractions",
+      "title": {
+        "ar": "جمع وطرح الكسور المتشابهة",
+        "en": "Add and subtract like fractions"
+      },
+      "explanation": {
+        "ar": "لما المقام واحد، اجمع أو اطرح البسط وسيب المقام زي ما هو.",
+        "en": "With the same denominator, add or subtract numerators and keep the denominator."
+      },
+      "video": {
+        "ar": "videos/a10-fractions-add-subtract_ar.mp4",
+        "en": "videos/a10-fractions-add-subtract_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "لو قسمنا شكل لجزئين متساويين، كل جزء اسمه إيه؟",
+          "prompt_en": "If a shape is split into two equal parts, what is each part called?",
+          "choices": [
+            "نصف",
+            "ربع",
+            "ثلث"
+          ],
+          "answer": "نصف",
+          "explanation_ar": "كل جزء من جزئين متساويين اسمه نصف.",
+          "explanation_en": "Each of two equal parts is a half."
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a10-decimals-intro",
+      "age": 10,
+      "order": 4,
+      "topic": "decimals",
+      "title": {
+        "ar": "مقدمة في الكسور العشرية",
+        "en": "Introduction to decimals"
+      },
+      "explanation": {
+        "ar": "الفاصلة العشرية بتفصل الآحاد عن الأجزاء من عشرة.",
+        "en": "The decimal point separates whole units from tenths and smaller parts."
+      },
+      "video": {
+        "ar": "videos/a10-decimals-intro_ar.mp4",
+        "en": "videos/a10-decimals-intro_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a10-multi-step-challenges",
+      "age": 10,
+      "order": 5,
+      "topic": "problem solving",
+      "title": {
+        "ar": "تحديات متعددة الخطوات",
+        "en": "Multi-step challenges"
+      },
+      "explanation": {
+        "ar": "اقرأ، خطط، حل خطوة خطوة، وبعدها راجع هل الإجابة منطقية.",
+        "en": "Read, plan, solve step by step, then check whether the answer makes sense."
+      },
+      "video": {
+        "ar": "videos/a10-multi-step-challenges_ar.mp4",
+        "en": "videos/a10-multi-step-challenges_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    },
+    {
+      "id": "a10-math-adventure-review",
+      "age": 10,
+      "order": 6,
+      "topic": "review",
+      "title": {
+        "ar": "مراجعة مغامرة الرياضيات",
+        "en": "Math adventure review"
+      },
+      "explanation": {
+        "ar": "دي مغامرة مراجعة تجمع مهارات الحساب اللي اتعلمتها.",
+        "en": "This review adventure combines the math skills you have learned."
+      },
+      "video": {
+        "ar": "videos/a10-math-adventure-review_ar.mp4",
+        "en": "videos/a10-math-adventure-review_en.mp4",
+        "status": "script_ready_file_not_included"
+      },
+      "duration_minutes": 2,
+      "questions": [
+        {
+          "prompt_ar": "مع مايلو 2 نجمة، وكسب 3 كمان. بقى معاه كام؟",
+          "prompt_en": "Milo has 2 stars and earns 3 more. How many now?",
+          "choices": [
+            4,
+            5,
+            6
+          ],
+          "answer": 5,
+          "explanation_ar": "2 + 3 = 5. شاطر!",
+          "explanation_en": "2 + 3 = 5. Well done!"
+        }
+      ],
+      "mastery_threshold": 0.8,
+      "reward_stars": 3
+    }
+  ]
+}
